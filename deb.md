@@ -1,0 +1,35 @@
+## Common Deb (apt) commands
+
+### upgrade
+- `sudo apt upgrade` & `sudo apt update`
+
+### Check daemon service
+- `sudo systemctl status service`
+
+### Start daemon service
+- `sudo systemctl start service`
+
+### Enable at sturtup daemon service
+- `sudo systemctl enable service`
+
+### Packages
+- install package
+`sudo apt install pckg`
+
+- uninstall package
+`sudo apt purge pckg*`
+
+### Individual package
+
+1. yt-dlp
+- `sudo wget https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp`
+
+- `sudo chmod a+rx /usr/local/bin/yt-dlp`
+
+2. Fastfetch (alt to neofetch)
+- `sudo add-apt-repository ppa:zhangsongcui3371/fastfetch`
+
+- `sudo apt install fastfetch`
+
+
+
