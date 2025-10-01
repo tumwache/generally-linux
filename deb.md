@@ -31,5 +31,14 @@
 
 - `sudo apt install fastfetch`
 
+3. Install qBittorent
+- `sudo apt install dirmngr ca-certificates software-properties-common apt-transport-https -y` #dependancies
+
+- `sudo add-apt-repository ppa:qbittorrent-team/qbittorrent-stable -y.` #ppa (micro app repo)
+
+- `sudo apt update` #recognize the new software
+
+- `sudo apt install qbittorrent`
+
 
 
