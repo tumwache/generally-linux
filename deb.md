@@ -42,3 +42,9 @@
 
 
 
+
+## Common deb Troubleshoot commands
+
+- `echo 'blacklist ntfs3' | sudo tee /etc/modprobe.d/disable-ntfs3.conf`
+
+This command fixes issues with mounting or accessing NTFS partitions by writing to the priveledged etc/modprobe.d/ to disable the **ntfs3** kernel module and use the older **ntfs-3g**
